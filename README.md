@@ -2,9 +2,7 @@
 
 - **Full Name:** Boahene Gad
 - **Student ID:** 22472010
-- **Repository Link:** https://github.com/<your-github-username>/dcit201-assignment2-php-22472010
-
-*(Replace `<your-github-username>` with your actual GitHub username before pushing.)*
+- **Repository Link:** https://github.com/22472010/dcit201-assignment2-php-22472010
 
 ---
 
